@@ -1,0 +1,11 @@
+{
+  "name": "aisaascompass-clinical-ai-bench",
+  "description": "2026 Clinical AI Scribing & Multi-Site Practice Management TCO Benchmark Verifier (Digitail vs ezyVet, Dolphin vs Cloud 9 Ortho)",
+  "authors": [
+    "Artem Varganich <info@aisaascompass.com>"
+  ],
+  "copyright": "Copyright \u00a9 2026, AI SaaS Compass",
+  "license": "MIT",
+  "homepage": "https://aisaascompass.com/",
+  "targetType": "library"
+}
